@@ -1,0 +1,15 @@
+[Unit]
+Description=Home Alone
+After=network.target
+
+[Service]
+ExecStart=/opt/home-alone/HomeAlone
+WorkingDirectory=/opt/home-alone
+Restart=on-failure
+User=lander
+Group=lander
+Environment=DOTNET_ROOT=/home/lander/.dotnet
+Environment=PATH=/home/lander/.dotnet:%s
+
+[Install]
+WantedBy=multi-user.target

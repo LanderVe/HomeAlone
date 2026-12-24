@@ -1,0 +1,16 @@
+# Party mode. Starting this stops home-alone, and the other way around.
+[Unit]
+Description=Home Alone (party schedule)
+After=network.target
+Conflicts=home-alone.service
+
+[Service]
+ExecStart=/opt/home-alone/HomeAlone --party
+WorkingDirectory=/opt/home-alone
+Restart=on-failure
+User=lander
+Group=lander
+Environment=DOTNET_ROOT=/home/lander/.dotnet
+
+[Install]
+WantedBy=multi-user.target
