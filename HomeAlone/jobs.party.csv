@@ -1,0 +1,54 @@
+Time;Relais;Action;JitterSeconds;Description
+
+# Party - every day of the week, no on/off simulation while guests are around
+# Evening: shared areas on
+0 0 17 * * ?;2.1;On;0;Party Keukeneiland aan
+0 0 17 * * ?;1.10;On;0;Party Keukenwerkblad aan
+0 0 17 * * ?;3.1;On;0;Party Spots keuken aan
+0 0 17 * * ?;3.3;On;0;Party Zitruimte rondom aan
+0 0 17 * * ?;3.4;On;0;Party Zithoek aan
+0 0 17 * * ?;3.5;On;0;Party Inkom aan
+0 0 17 * * ?;2.4;On;0;Party WC aan
+0 0 17 * * ?;2.7;On;0;Party WC aan
+0 0 17 * * ?;2.12;On;0;Party Bijkeuken aan
+
+# Night: everything off
+0 0 2 * * ?;2.1;Off;0;Party Keukeneiland uit
+0 0 2 * * ?;1.10;Off;0;Party Keukenwerkblad uit
+0 0 2 * * ?;3.1;Off;0;Party Spots keuken uit
+0 0 2 * * ?;3.3;Off;0;Party Zitruimte rondom uit
+0 0 2 * * ?;3.4;Off;0;Party Zithoek uit
+0 0 2 * * ?;3.5;Off;0;Party Inkom uit
+0 0 2 * * ?;2.4;Off;0;Party WC uit
+0 0 2 * * ?;2.7;Off;0;Party WC uit
+0 0 2 * * ?;2.12;Off;0;Party Bijkeuken uit
+
+# Morning after the party: same times as the weekend morning routine
+0 0 8 * * ?;2.6;On;20;Party Ochtend Nachthal ochtend aan
+0 0 8 * * ?;2.8;On;20;Party Ochtend Master ochtend aan
+0 2 8 * * ?;1.11;On;20;Party Ochtend Badkamer ochtendroutine aan
+0 12 8 * * ?;1.11;Off;20;Party Ochtend Badkamer ochtendroutine uit
+0 15 8 * * ?;2.8;Off;20;Party Ochtend Master ochtend uit
+
+0 30 8 * * ?;2.1;On;20;Party Ochtend Keukeneiland aan
+0 30 8 * * ?;1.10;On;20;Party Ochtend Keukenwerkblad aan
+0 30 8 * * ?;3.1;On;20;Party Ochtend Spots keuken aan
+0 30 8 * * ?;3.3;On;20;Party Ochtend Zitruimte rondom aan
+0 30 8 * * ?;3.4;On;20;Party Ochtend Zithoek aan
+
+20 45 8 * * ?;2.4;On;20;Party Ochtend WC ochtend aan
+20 50 8 * * ?;2.4;Off;20;Party Ochtend WC ochtend uit
+
+0 0 9 * * ?;3.2;On;30;Party Ochtend Kidsroom ochtend aan
+
+0 30 9 * * ?;2.6;On;20;Party Ochtend Nachthal kidsroutine aan
+0 32 9 * * ?;1.11;On;20;Party Ochtend Badkamer kidsroutine aan
+0 42 9 * * ?;1.11;Off;20;Party Ochtend Badkamer kidsroutine uit
+0 45 9 * * ?;2.6;Off;20;Party Ochtend Nachthal kidsroutine uit
+
+0 0 10 * * ?;1.10;Off;20;Party Ochtend Keukenwerkblad uit
+0 5 10 * * ?;3.1;Off;120;Party Ochtend Spots keuken uit
+0 12 10 * * ?;3.4;Off;120;Party Ochtend Zithoek uit
+0 12 10 * * ?;3.3;Off;120;Party Ochtend Zitruimte rondom uit
+0 14 10 * * ?;2.1;Off;120;Party Ochtend Keukeneiland uit
+0 0 11 * * ?;3.2;Off;20;Party Ochtend Kidsroom ochtend uit

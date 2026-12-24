@@ -9,7 +9,7 @@ internal class ScheduleConfigurator(IOptions<ApplicationSettings> appSettings)
 {
     public void Configure(QuartzOptions options)
     {
-        string csvPath = appSettings.Value.JobsCsvPath;
+        string csvPath = appSettings.Value.ActiveJobsCsvPath;
         var jobInfos = JobCsvLoader.LoadJobsFromCsv(csvPath);
 
         foreach (var jobInfo in jobInfos)
